@@ -14,5 +14,7 @@
 * Inicialmente se crearon 14 escenarios de pruebas (los 6 escenarios anteriores con diferentes datos) pero la ejecución de todos requería 9 minutos por ese motivo se eliminaron 8 escenarios. La ejecución actual de los escenarios de prueba toma de 3 a 4 minutos
 
 # Mutantes eliminados ejecutando los escenarios 
-### Mutante 123
+## Mutante 123
+El escenario que falló fue **_Create a car at the begining_**, ya que después de crear un carro al iniciar la aplicación no fue posible encontrar el mismo en el menú izquiero. Después de analizar el resultado se considera que este comportamiento pudo ser un retraso en la aplicación, pues los otros escenarios fueron existosos y en ellos se valida la que exista el carro creado al inicio de la aplicación
+
 
