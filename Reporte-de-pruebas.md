@@ -15,7 +15,7 @@
 
 # Mutantes eliminados ejecutando los escenarios 
 ## Mutante 123
-El escenario que falló fue **_Create a car at the begining_**, ya que después de crear un carro al iniciar la aplicación no fue posible encontrar el mismo en el menú izquiero. Después de analizar el resultado se considera que este comportamiento pudo ser un retraso en la aplicación, pues los otros escenarios fueron existosos y en ellos se valida la que exista el carro creado al inicio de la aplicación
+El escenario que falló fue **_Create a car at the begining_**, ya que después de crear un carro al iniciar la aplicación no fue posible encontrar el mismo en el menú izquierdo. Después de analizar el resultado se considera que este comportamiento pudo ser un retardo en la interfaz, pues los otros escenarios fueron existosos y en ellos se valida la que exista el carro creado al inicio de la aplicación
 
 ## Mutante 171
 El escenario que falló fue **_Refueling a car_**, alcanzó a generar hasta la primera imagen de la pantalla de adición de combustible y el dispositivo se apagó. Se vuelve a lanzar la ejecución de pruebas de este mutante y fue exitosa, por lo tanto se considera que fue un problema de infraestructura
@@ -30,3 +30,15 @@ La aplicación no puede iniciar, por lo tanto los 6 escenarios son fallidos. El 
     ./features/support/app_installation_hooks.rb:18:in 'Before'
     'package' not found in aapt output (RuntimeError)
     ./features/support/app_life_cycle_hooks.rb:5:in 'Before'
+
+## Mutante 292 
+El escenario que falló fue **_Create a car at the begining_**, ya que después de crear un carro al iniciar la aplicación no fue posible encontrar el mismo en el menú izquierdo. Después de analizar el resultado se considera que este comportamiento pudo ser un retardo en la interfaz, pues los otros escenarios fueron existosos y en ellos se valida la que exista el carro creado al inicio de la aplicación. El error registrado fue el siguiente:
+    Timeout waiting for elements: * {text CONTAINS[c] 'Kia Rio Spice'} (Calabash::Android::WaitHelpers::WaitError)
+    features/ManageCarInformation.feature:13:in `Then I see the text "Kia Rio Spice"'
+
+## Mutante 305
+Este mutante fallan los 6 escenarios y cada uno por diferentes razones, a continuación se menciona el error en cada uno de ellos.
+ * Escenario "Create a car at the begining"
+    HTTPClient::KeepAliveDisconnected: An existing connection was forcibly closed by the remote host. @ io_fillbuf - fd:3  (HTTPClient::KeepAliveDisconnected)
+    features/ManageCarInformation.feature:4:in `Given I press the "CREATE A CAR" button'
+
