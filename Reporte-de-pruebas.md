@@ -39,32 +39,43 @@ El escenario que falló fue **_Create a car at the begining_**, ya que después 
 
 ## Mutante 305
 Este mutante fallan los 6 escenarios y cada uno por diferentes razones, a continuación se menciona el error en cada uno de ellos.
+
 * Escenario **Create a car at the begining**
+```
+HTTPClient::KeepAliveDisconnected: An existing connection was forcibly closed by the remote host. @ io_fillbuf - fd:3  (HTTPClient::KeepAliveDisconnected)
+features/ManageCarInformation.feature:4:in `Given I press the "CREATE A CAR" button'
+```
 
-    swgsfgdfg
-    
+* Escenario **add another car**
+``` 
+Timeout waiting for elements: * {text CONTAINS[c] 'Kia Rio Spice'} (Calabash::Android::WaitHelpers::WaitError)
+features/ManageCarInformation.feature:18:in `Then I see the text "Kia Rio Spice"'
+```
+* Escenario **update fuel type settings**
+```
+Timeout waiting for elements: * {text CONTAINS[c] 'Settings'} (Calabash::Android::WaitHelpers::WaitError)
+features/ManageCarInformation.feature:42:in `Then I touch the "Settings" text'
+```
+* Escenario **Refueling a car**
+```
+Timeout waiting for elements: * {text CONTAINS[c] 'Kia Rio Spice'} (Calabash::Android::WaitHelpers::WaitError)
+features/ManageCarInformation.feature:87:in 'Then I touch the "Kia Rio Spice" text'
+features/ManageCarInformation.feature:57:in 'Then I touch the "Kia Rio Spice" text'
+```
+
+* Escenario **Add other expenditure**
+```
+Timeout waiting for elements: * {text CONTAINS[c] 'Kia Rio Spice'} (Calabash::Android::WaitHelpers::WaitError)
+features/ManageCarInformation.feature:124:in `Then I touch the "Kia Rio Spice" text'
+features/ManageCarInformation.feature:94:in `Then I touch the "Kia Rio Spice" text'
+```
+
+* Escenario **Add other income**
+```
+Timeout waiting for elements: * {text CONTAINS[c] 'Kia Rio Spice'} (Calabash::Android::WaitHelpers::WaitError)
+features/ManageCarInformation.feature:162:in `Then I touch the "Kia Rio Spice" text'
+features/ManageCarInformation.feature:131:in `Then I touch the "Kia Rio Spice" text'
+```
 
 
-    HTTPClient::KeepAliveDisconnected: An existing connection was forcibly closed by the remote host. @ io_fillbuf - fd:3  (HTTPClient::KeepAliveDisconnected)
-        features/ManageCarInformation.feature:4:in `Given I press the "CREATE A CAR" button'
-
-    
-
-
-  * Escenario **add another car**
-    
-    Timeout waiting for elements: * {text CONTAINS[c] 'Kia Rio Spice'} (Calabash::Android::WaitHelpers::WaitError)
-    features/ManageCarInformation.feature:18:in `Then I see the text "Kia Rio Spice"'
-
-  * Escenario **update fuel type settings**
-
-    Timeout waiting for elements: * {text CONTAINS[c] 'Settings'} (Calabash::Android::WaitHelpers::WaitError)
-    features/ManageCarInformation.feature:42:in `Then I touch the "Settings" text'
-
-  * Escenario **Refueling a car**
-
-
-    Timeout waiting for elements: * {text CONTAINS[c] 'Kia Rio Spice'} (Calabash::Android::WaitHelpers::WaitError)
-    features/ManageCarInformation.feature:87:in 'Then I touch the "Kia Rio Spice" text'
-    features/ManageCarInformation.feature:57:in 'Then I touch the "Kia Rio Spice" text'
 
