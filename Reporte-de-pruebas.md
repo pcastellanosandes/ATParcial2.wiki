@@ -20,3 +20,6 @@ El escenario que falló fue **_Create a car at the begining_**, ya que después 
 ## Mutante 171
 El escenario que falló fue **_Refueling a car_**, alcanzó a generar hasta la primera imagen de la pantalla de adición de combustible y el dispositivo se apagó
 
+## Mutante 251
+El escenario que falló fue **_Refueling a car_**, alcanzó a generar hasta la segunda imagen de la pantalla que muestra todos los registros de adición de combustible al vehículo
+
