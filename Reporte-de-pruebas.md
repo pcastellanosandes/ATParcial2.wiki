@@ -113,4 +113,97 @@ features/ManageCarInformation.feature:162:in `Then I touch the "Kia Rio Spice" t
 features/ManageCarInformation.feature:131:in `Then I touch the "Kia Rio Spice" text'
 ```
 
+## Mutante 307
+Este mutante fallan los 6 escenarios y cada uno por diferentes razones, a continuación se menciona el error en cada uno de ellos.
+* Escenario **Create a car at the begining**
+```
+HTTPClient::KeepAliveDisconnected:  (HTTPClient::KeepAliveDisconnected)
+features/ManageCarInformation.feature:5:in `Then I enter text "Kia Rio Spice" into field with id "edt_name"'
+```
+* Escenario **add another car**
+``` 
+Timeout waiting for elements: * {text CONTAINS[c] 'Kia Rio Spice'} (Calabash::Android::WaitHelpers::WaitError)
+features/ManageCarInformation.feature:18:in `Then I see the text "Kia Rio Spice"'
+```
+* Escenario **update fuel type settings**
+```
+Timeout waiting for elements: * {text CONTAINS[c] 'Settings'} (Calabash::Android::WaitHelpers::WaitError)
+features/ManageCarInformation.feature:42:in `Then I touch the "Settings" text'
+```
+* Escenario **Refueling a car**
+```
+Timeout waiting for elements: * {text CONTAINS[c] 'Kia Rio Spice'} (Calabash::Android::WaitHelpers::WaitError)
+features/ManageCarInformation.feature:87:in 'Then I touch the "Kia Rio Spice" text'
+features/ManageCarInformation.feature:57:in 'Then I touch the "Kia Rio Spice" text'
+```
 
+* Escenario **Add other expenditure**
+```
+Timeout waiting for elements: * {text CONTAINS[c] 'Kia Rio Spice'} (Calabash::Android::WaitHelpers::WaitError)
+features/ManageCarInformation.feature:124:in `Then I touch the "Kia Rio Spice" text'
+features/ManageCarInformation.feature:94:in `Then I touch the "Kia Rio Spice" text'
+```
+
+* Escenario **Add other income**
+```
+Timeout waiting for elements: * {text CONTAINS[c] 'Kia Rio Spice'} (Calabash::Android::WaitHelpers::WaitError)
+features/ManageCarInformation.feature:162:in `Then I touch the "Kia Rio Spice" text'
+features/ManageCarInformation.feature:131:in `Then I touch the "Kia Rio Spice" text'
+```
+
+## Mutante 308
+Este mutante fallan los 6 escenarios y cada uno por diferentes razones, a continuación se menciona el error en cada uno de ellos.
+* Escenario **Create a car at the begining**
+```
+HTTPClient::KeepAliveDisconnected:  (HTTPClient::KeepAliveDisconnected)
+features/ManageCarInformation.feature:5:in `Then I enter text "Kia Rio Spice" into field with id "edt_name"'
+```
+* Escenario **add another car**
+``` 
+Timeout waiting for elements: * {text CONTAINS[c] 'Kia Rio Spice'} (Calabash::Android::WaitHelpers::WaitError)
+features/ManageCarInformation.feature:18:in `Then I see the text "Kia Rio Spice"'
+```
+* Escenario **update fuel type settings**
+```
+Timeout waiting for elements: * {text CONTAINS[c] 'Settings'} (Calabash::Android::WaitHelpers::WaitError)
+features/ManageCarInformation.feature:42:in `Then I touch the "Settings" text'
+```
+* Escenario **Refueling a car**
+```
+Timeout waiting for elements: * {text CONTAINS[c] 'Kia Rio Spice'} (Calabash::Android::WaitHelpers::WaitError)
+features/ManageCarInformation.feature:87:in 'Then I touch the "Kia Rio Spice" text'
+features/ManageCarInformation.feature:57:in 'Then I touch the "Kia Rio Spice" text'
+```
+
+* Escenario **Add other expenditure**
+```
+Timeout waiting for elements: * {text CONTAINS[c] 'Kia Rio Spice'} (Calabash::Android::WaitHelpers::WaitError)
+features/ManageCarInformation.feature:124:in `Then I touch the "Kia Rio Spice" text'
+features/ManageCarInformation.feature:94:in `Then I touch the "Kia Rio Spice" text'
+```
+
+* Escenario **Add other income**
+```
+Timeout waiting for elements: * {text CONTAINS[c] 'Kia Rio Spice'} (Calabash::Android::WaitHelpers::WaitError)
+features/ManageCarInformation.feature:162:in `Then I touch the "Kia Rio Spice" text'
+features/ManageCarInformation.feature:131:in `Then I touch the "Kia Rio Spice" text'
+```
+
+## Mutante 310
+Este mutante fallan 3 escenarios, a continuación se menciona el error en cada uno de ellos.
+* Escenario **add another car**
+``` 
+Timeout waiting for elements: * {text CONTAINS[c] 'Kia Rio Spice'} (Calabash::Android::WaitHelpers::WaitError)
+features/ManageCarInformation.feature:18:in `Then I see the text "Kia Rio Spice"'
+```
+* Escenario **Add other expenditure**
+```
+features/ManageCarInformation.feature:124:in `Then I press view with id "text1"'
+features/ManageCarInformation.feature:98:in `Then I press view with id "text1"'
+```
+
+* Escenario **Add other income**
+```
+features/ManageCarInformation.feature:124:in `Then I press view with id "text1"'
+features/ManageCarInformation.feature:98:in `Then I press view with id "text1"'
+```
