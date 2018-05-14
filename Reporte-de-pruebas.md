@@ -23,3 +23,13 @@ El escenario que falló fue **_Refueling a car_**, alcanzó a generar hasta la p
 ## Mutante 251
 El escenario que falló fue **_Refueling a car_**, alcanzó a generar hasta la segunda imagen de la pantalla que muestra todos los registros de adición de combustible al vehículo y el dispositivo se apagó. Se vuelve a lanzar la ejecución de pruebas de este mutante y fue exitosa, por lo tanto se considera que fue un problema de infraestructura
 
+##Mutante 270
+La aplicación no puede iniciar, por lo tanto los 6 escenarios son fallidos. El error que se presenta es el siguiente:
+`'package' not found in aapt output (RuntimeError)
+
+  ./features/support/app_installation_hooks.rb:18:in `Before'
+
+  'package' not found in aapt output (RuntimeError)
+
+  ./features/support/app_life_cycle_hooks.rb:5:in `Before'
+`
