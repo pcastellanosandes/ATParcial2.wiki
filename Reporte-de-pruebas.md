@@ -33,12 +33,25 @@ La aplicación no puede iniciar, por lo tanto los 6 escenarios son fallidos. El 
 
 ## Mutante 292 
 El escenario que falló fue **_Create a car at the begining_**, ya que después de crear un carro al iniciar la aplicación no fue posible encontrar el mismo en el menú izquierdo. Después de analizar el resultado se considera que este comportamiento pudo ser un retardo en la interfaz, pues los otros escenarios fueron existosos y en ellos se valida la que exista el carro creado al inicio de la aplicación. El error registrado fue el siguiente:
+
     Timeout waiting for elements: * {text CONTAINS[c] 'Kia Rio Spice'} (Calabash::Android::WaitHelpers::WaitError)
     features/ManageCarInformation.feature:13:in `Then I see the text "Kia Rio Spice"'
 
 ## Mutante 305
 Este mutante fallan los 6 escenarios y cada uno por diferentes razones, a continuación se menciona el error en cada uno de ellos.
- * Escenario "Create a car at the begining"
+  * Escenario **Create a car at the begining**
+
     HTTPClient::KeepAliveDisconnected: An existing connection was forcibly closed by the remote host. @ io_fillbuf - fd:3  (HTTPClient::KeepAliveDisconnected)
     features/ManageCarInformation.feature:4:in `Given I press the "CREATE A CAR" button'
+
+  * Escenario **add another car**
+
+    Timeout waiting for elements: * {text CONTAINS[c] 'Kia Rio Spice'} (Calabash::Android::WaitHelpers::WaitError)
+    features/ManageCarInformation.feature:18:in `Then I see the text "Kia Rio Spice"'
+
+  * Escenario **update fuel type settings**
+
+    Timeout waiting for elements: * {text CONTAINS[c] 'Settings'} (Calabash::Android::WaitHelpers::WaitError)
+    features/ManageCarInformation.feature:42:in `Then I touch the "Settings" text'
+
 
