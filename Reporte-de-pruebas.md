@@ -31,5 +31,4 @@ La aplicación no puede iniciar, por lo tanto los 6 escenarios son fallidos. El 
 
   'package' not found in aapt output (RuntimeError)
 
-  ./features/support/app_life_cycle_hooks.rb:5:in 'Before'
-`
+  ./features/support/app_life_cycle_hooks.rb:5:in 'Before'`
