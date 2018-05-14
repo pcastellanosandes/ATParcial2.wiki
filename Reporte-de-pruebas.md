@@ -41,6 +41,10 @@ El escenario que falló fue **_Create a car at the begining_**, ya que después 
 Este mutante fallan los 6 escenarios y cada uno por diferentes razones, a continuación se menciona el error en cada uno de ellos.
 * Escenario **Create a car at the begining**
 
+    swgsfgdfg
+    
+
+
     HTTPClient::KeepAliveDisconnected: An existing connection was forcibly closed by the remote host. @ io_fillbuf - fd:3  (HTTPClient::KeepAliveDisconnected)
         features/ManageCarInformation.feature:4:in `Given I press the "CREATE A CAR" button'
 
