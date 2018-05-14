@@ -1,7 +1,7 @@
 # Resultados 
 * Para la ejecución de pruebas se requirió:
    * Crear escenarios de pruebas auto-documentados usando Gherkin y Calabash 
-   * Herramienta encargada de ejecutar los escenarios previamente mencionados 
+   * Herramienta encargada de ejecutar los escenarios previamente mencionados. Esta herramienta es un script python el cual hace invocación por consola de los scenarios para cada uno de los APK entregados. 
 
 * Se invirtió 8 horas creando pruebas E2E sobre el APK original, en las cuales se logró generar 6 escenarios para la ejecución, dichos escenarios son: 
    * Adición de un carro al inicio de la aplicación
