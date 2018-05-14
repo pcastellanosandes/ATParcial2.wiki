@@ -27,9 +27,9 @@ El escenario que falló fue **_Refueling a car_**, alcanzó a generar hasta la s
 La aplicación no puede iniciar, por lo tanto los 6 escenarios son fallidos. El error que se presenta es el siguiente:
 `'package' not found in aapt output (RuntimeError)
 
-  ./features/support/app_installation_hooks.rb:18:in `Before'
+  ./features/support/app_installation_hooks.rb:18:in 'Before'
 
   'package' not found in aapt output (RuntimeError)
 
-  ./features/support/app_life_cycle_hooks.rb:5:in `Before'
+  ./features/support/app_life_cycle_hooks.rb:5:in 'Before'
 `
