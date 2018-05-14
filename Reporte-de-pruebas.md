@@ -18,8 +18,8 @@
 El escenario que falló fue **_Create a car at the begining_**, ya que después de crear un carro al iniciar la aplicación no fue posible encontrar el mismo en el menú izquiero. Después de analizar el resultado se considera que este comportamiento pudo ser un retraso en la aplicación, pues los otros escenarios fueron existosos y en ellos se valida la que exista el carro creado al inicio de la aplicación
 
 ## Mutante 171
-El escenario que falló fue **_Refueling a car_**, alcanzó a generar hasta la primera imagen de la pantalla de adición de combustible y el dispositivo se apagó
+El escenario que falló fue **_Refueling a car_**, alcanzó a generar hasta la primera imagen de la pantalla de adición de combustible y el dispositivo se apagó. Se vuelve a lanzar la ejecución de pruebas de este mutante y fue exitosa, por lo tanto se considera que fue un problema de infraestructura
 
 ## Mutante 251
-El escenario que falló fue **_Refueling a car_**, alcanzó a generar hasta la segunda imagen de la pantalla que muestra todos los registros de adición de combustible al vehículo
+El escenario que falló fue **_Refueling a car_**, alcanzó a generar hasta la segunda imagen de la pantalla que muestra todos los registros de adición de combustible al vehículo y el dispositivo se apagó. Se vuelve a lanzar la ejecución de pruebas de este mutante y fue exitosa, por lo tanto se considera que fue un problema de infraestructura
 
